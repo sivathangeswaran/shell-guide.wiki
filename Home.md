@@ -28,3 +28,14 @@ All the App/Module Controllers defined moduleController.js file, for e.g. demoCo
 - The default landing View template is always called as “home.html” and this will be auto-generated with the IRSuite VS templates. Further templates and includes can be manually added as per the requirement under the respective folders
 
 
+E.g. 
+
+    var globalModule = angular.module("globalModule", [
+	    "ui.router",
+	    "uirouteManagerModule",
+	    "ngRoute",
+	    "ngResource",
+	    "ui.bootstrap",
+	    "validation",
+	    "angularFileUpload"
+    ]);
