@@ -3,9 +3,7 @@
 
 This section describes the naming conventions and standards to be followed on the client-side code
 
-In general, camel case must be used for variable names, method names and json properties.
-
-An exception is Request/Response json objects & their properties. Since these are serialized replicas of their server-side equivalents, they would follow the server-side standard, i.e. Pascal casing.
+In general, camel case must be used for variable names, method names and json properties. An exception is Request/Response json objects & their properties. Since these are serialized replicas of their server-side equivalents, they would follow the server-side standard, i.e. Pascal casing.
 
 ## AngularJS ##
 
@@ -26,7 +24,6 @@ All the App/Module Controllers defined moduleController.js file, for e.g. demoCo
 - Files in includes folder, will have the functionality as name of the file
 - All the HTML should be created in files and added as template to the Views via route-config file. Any other HTML files which are directly included in into another HTML or as directive, should be added as Includes. There is an “includes” folder in the same level
 - The default landing View template is always called as “home.html” and this will be auto-generated with the IRSuite VS templates. Further templates and includes can be manually added as per the requirement under the respective folders
-
 
 E.g. 
 
