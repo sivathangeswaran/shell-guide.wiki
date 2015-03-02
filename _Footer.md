@@ -1,1 +1,1 @@
-Shell-Guide (internal)| [[Home]]
+Shell-Guide (internal) | [[Home]]
