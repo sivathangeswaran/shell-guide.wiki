@@ -71,6 +71,6 @@ We can manually set the entitlements if it’s different from parent (feature en
 
 Then we save the contract and the controller is updated as shown below
 
-    <Image2>
+![](https://github.com/Sivakumaresan/shell-guide/blob/master/content/Entitlements/image2.png)
 
 So the OperationId in the contract becomes the ApiId in the Controller
