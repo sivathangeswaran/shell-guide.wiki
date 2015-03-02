@@ -6,4 +6,11 @@
 **Features**
 
 * [[Entitlements]]
+* [[Grunt Tasks]]
+* [[Bundler Tool]]
+* [[Upload Utility Elasticsearch]]
 
+** Support Pages**
+
+* [[Application logs]]
+* [[Health check]]
