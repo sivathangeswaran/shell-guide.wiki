@@ -55,8 +55,8 @@ If we are adding a new feature –to IRSuite, we need to add the feature under o
 
 ### Generating Api Id ###
 First of all, we need to set the ModuleId/Service Id( if it doesn’t exists) in the contract as shown below
+![](https://github.com/Sivakumaresan/shell-guide/blob/master/content/Entitlements/image1.png)
 
-    ![](https://github.com/Sivakumaresan/shell-guide/blob/master/content/Entitlements/image1.png)
 The moduleId corresponds to the module id in EntitlementConfig.xml and Service Id corre-sponds the Feature Id in EntitlementConfig.xml.
 
 Then we need to set Operation Id for each operation for which [SkipWebApi] attribute is NOT Set. 
