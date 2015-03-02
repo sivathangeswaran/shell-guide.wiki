@@ -5,7 +5,7 @@ You can create a New AngularJS App under the respective Module with the availabl
     Note: You should have installed IRSuite VSIX (https://sami.cdt.int.thomsonreuters.com/svn/t1irnew_nextgen/trunk/tools/nasdaq/Nasdaq.Corporate.Portal.Infrastructure.Tools.VSExtensions.vsix)
 
 1.	Right Click on MVC View’s Apps folder and Add -> New Item and Select IR Suite Angular App
-
+![](https://github.com/Sivakumaresan/shell-guide/blob/master/content/HowTo/image1.png)
 2.	Set Proper name based on your business domain to the cshtml file, which will be your landing page for your Controller.
 3.	Clicking on Add will create all required basic files with some predefined settings. I have listed it all below.
 4.	Set an new App Name and clicking on add, will be adding a new App through VS Template “IR Suite Angular App” will create below files, 
