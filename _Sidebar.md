@@ -7,7 +7,7 @@
 * [[Entitlements]]
 * [[Grunt Tasks]]
 * [[Bundler Tool]]
-* [[Upload Utility Elasticsearch]]
+* [[Elasticsearch Upload]]
 
 **Support Pages**
 * [[Application logs]]
