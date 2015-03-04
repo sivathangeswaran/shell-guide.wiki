@@ -2,7 +2,7 @@
 
 You can create a New AngularJS App under the respective Module with the available IRSuite Visual Studio templates. We have Visual Studio templates created and available under IRSuite if below extension is installed. Once we have the extension installed follow below steps to create a new AngularJS App
 
-    Note: You should have installed IRSuite VSIX (https://sami.cdt.int.thomsonreuters.com/svn/t1irnew_nextgen/trunk/tools/nasdaq/Nasdaq.Corporate.Portal.Infrastructure.Tools.VSExtensions.vsix)
+    Note: You should have installed IRSuite VSIX (link)
 
 1.	Right Click on MVC View’s Apps folder and Add -> New Item and Select IR Suite Angular App
 ![](https://github.com/Sivakumaresan/shell-guide/blob/master/content/HowTo/image1.png)
